@@ -1,0 +1,15 @@
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+requests==2.34.2
+SQLAlchemy==2.1.10
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+matplotlib==3.11.2
+seaborn==0.13.2
+pyarrow==26.0.1
+pytest==9.2.0
+tqdm==4.70.1
+jupyter==1.1.1
+openpyxl==3.1.5
