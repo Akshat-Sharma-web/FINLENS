@@ -1,0 +1,49 @@
+concept_code,taxonomy,xbrl_tag,policy_code,policy_reason
+revenue,us-gaap,Revenues,conditional,Verify complete consolidated revenue scope
+revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,conditional,Verify complete consolidated revenue scope
+revenue,us-gaap,SalesRevenueNet,conditional,Verify complete consolidated revenue scope
+cost_of_revenue,us-gaap,CostOfRevenue,conditional,Verify complete consolidated revenue cost scope
+cost_of_revenue,us-gaap,CostOfGoodsAndServicesSold,conditional,Verify complete consolidated revenue cost scope
+gross_profit,us-gaap,GrossProfit,direct,Compatible candidate subject to standard reconciliation
+operating_income,us-gaap,OperatingIncomeLoss,direct,Compatible candidate subject to standard reconciliation
+net_income,us-gaap,NetIncomeLoss,direct,Compatible candidate subject to standard reconciliation
+income_tax,us-gaap,IncomeTaxExpenseBenefit,direct,Compatible candidate subject to standard reconciliation
+interest_expense,us-gaap,InterestExpense,conditional,Verify gross interest expense and financing scope
+total_assets,us-gaap,Assets,direct,Compatible candidate subject to standard reconciliation
+current_assets,us-gaap,AssetsCurrent,direct,Compatible candidate subject to standard reconciliation
+total_liabilities,us-gaap,Liabilities,direct,Compatible candidate subject to standard reconciliation
+current_liabilities,us-gaap,LiabilitiesCurrent,direct,Compatible candidate subject to standard reconciliation
+stockholders_equity,us-gaap,StockholdersEquity,direct,Compatible candidate subject to standard reconciliation
+cash_and_equivalents,us-gaap,CashAndCashEquivalentsAtCarryingValue,conditional,Verify unrestricted cash and cash equivalent scope
+short_term_investments,us-gaap,ShortTermInvestments,conditional,Verify complete investments excluding cash equivalents
+accounts_receivable,us-gaap,AccountsReceivableNetCurrent,conditional,Verify current trade receivables scope
+inventory,us-gaap,InventoryNet,direct,Compatible candidate subject to standard reconciliation
+accounts_payable,us-gaap,AccountsPayableCurrent,conditional,Verify current trade payables scope
+short_term_debt,us-gaap,DebtCurrent,conditional,Verify complete current debt including finance leases
+long_term_debt,us-gaap,LongTermDebtNoncurrent,conditional,Verify noncurrent debt and finance lease inclusion
+retained_earnings,us-gaap,RetainedEarningsAccumulatedDeficit,direct,Compatible candidate subject to standard reconciliation
+operating_cash_flow,us-gaap,NetCashProvidedByUsedInOperatingActivities,direct,Compatible candidate subject to standard reconciliation
+investing_cash_flow,us-gaap,NetCashProvidedByUsedInInvestingActivities,direct,Compatible candidate subject to standard reconciliation
+financing_cash_flow,us-gaap,NetCashProvidedByUsedInFinancingActivities,direct,Compatible candidate subject to standard reconciliation
+capital_expenditure,us-gaap,PaymentsToAcquirePropertyPlantAndEquipment,direct,Compatible candidate subject to standard reconciliation
+depreciation_amortization,us-gaap,DepreciationDepletionAndAmortization,conditional,Verify complete depreciation and amortization scope
+property_plant_equipment,us-gaap,PropertyPlantAndEquipmentNet,direct,Compatible candidate subject to standard reconciliation
+income_before_tax,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,conditional,Verify continuing operations and equity method scope
+income_before_tax,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,conditional,Verify continuing operations and equity method scope
+total_equity,us-gaap,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,direct,Compatible candidate subject to standard reconciliation
+temporary_equity,us-gaap,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,conditional,Verify complete separately classified temporary equity
+consolidated_net_income,us-gaap,ProfitLoss,direct,Compatible candidate subject to standard reconciliation
+noncontrolling_interest,us-gaap,MinorityInterest,conditional,Verify permanent equity excluding temporary equity
+noncurrent_liabilities,us-gaap,LiabilitiesNoncurrent,component,Supporting input requiring scope and overlap verification
+cash_and_short_term_investments,us-gaap,CashCashEquivalentsAndShortTermInvestments,component,Supporting input requiring scope and overlap verification
+short_term_borrowings,us-gaap,ShortTermBorrowings,component,Supporting input requiring scope and overlap verification
+current_long_term_debt,us-gaap,LongTermDebtCurrent,component,Supporting input requiring scope and overlap verification
+total_long_term_debt,us-gaap,LongTermDebt,component,Supporting input requiring scope and overlap verification
+commercial_paper,us-gaap,CommercialPaper,component,Supporting input requiring scope and overlap verification
+current_debt_and_lease_obligations,us-gaap,LongTermDebtAndCapitalLeaseObligationsCurrent,component,Supporting input requiring scope and overlap verification
+current_finance_lease_liabilities,us-gaap,FinanceLeaseLiabilityCurrent,component,Supporting input requiring scope and overlap verification
+current_finance_lease_liabilities,us-gaap,CapitalLeaseObligationsCurrent,component,Supporting input requiring scope and overlap verification
+noncurrent_finance_lease_liabilities,us-gaap,FinanceLeaseLiabilityNoncurrent,component,Supporting input requiring scope and overlap verification
+noncurrent_finance_lease_liabilities,us-gaap,CapitalLeaseObligationsNoncurrent,component,Supporting input requiring scope and overlap verification
+interest_expense_debt,us-gaap,InterestExpenseDebt,component,Supporting input requiring scope and overlap verification
+short_term_investments,us-gaap,MarketableSecuritiesCurrent,conditional,Verify complete investments excluding cash equivalents

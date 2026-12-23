@@ -1,0 +1,6 @@
+rule_id,target_concept,input_concept_a,operator,input_concept_b,priority,requires_scope_verification,rule_notes
+DF001,total_liabilities,current_liabilities,add,noncurrent_liabilities,1,true,Require complete and mutually exclusive liability classifications
+DF002,gross_profit,revenue,subtract,cost_of_revenue,1,true,Require matching consolidated revenue and cost scope
+DF003,stockholders_equity,total_equity,subtract,noncontrolling_interest,1,true,Require permanent equity and matching noncontrolling interest scope
+DF004,short_term_investments,cash_and_short_term_investments,subtract,cash_and_equivalents,1,true,Require identical cash definitions and investment scope
+DF005,cash_and_equivalents,cash_and_short_term_investments,subtract,short_term_investments,1,true,Require complete investment balance and matching cash scope

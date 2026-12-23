@@ -53,3 +53,10 @@ data/exports/*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Internal development review archives
+/finlens_expanded_verification_review.zip
+/finlens_preprocessing_review.zip
+
+# Generated intermediate data-quality audits
+/reports/data_quality/

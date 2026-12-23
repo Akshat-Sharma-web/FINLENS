@@ -1,0 +1,83 @@
+﻿{
+    "name": "FINLENS Institutional Research",
+    "dataColors": [
+        "#244D5E",
+        "#A85D36",
+        "#73787A",
+        "#627B66",
+        "#557C98"
+    ],
+    "background": "#FFFFFF",
+    "foreground": "#24282B",
+    "foregroundNeutralSecondary": "#555B5D",
+    "foregroundNeutralTertiary": "#A4A7A6",
+    "backgroundLight": "#F2F1ED",
+    "backgroundNeutral": "#E3E3DF",
+    "tableAccent": "#244D5E",
+    "good": "#356247",
+    "neutral": "#73787A",
+    "bad": "#A33D35",
+    "textClasses": {
+        "callout": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 26,
+            "color": "#24282B"
+        },
+        "title": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 13,
+            "color": "#24282B"
+        },
+        "header": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 11,
+            "color": "#24282B"
+        },
+        "label": {
+            "fontFace": "Segoe UI",
+            "fontSize": 11,
+            "color": "#555B5D"
+        }
+    },
+    "visualStyles": {
+        "page": {
+            "*": {
+                "background": [
+                    {
+                        "color": {
+                            "solid": {
+                                "color": "#F2F1ED"
+                            }
+                        },
+                        "transparency": 0
+                    }
+                ]
+            }
+        },
+        "*": {
+            "*": {
+                "border": [
+                    {
+                        "show": true,
+                        "width": 1,
+                        "radius": 0,
+                        "color": {
+                            "solid": {
+                                "color": "#D5D5D0"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "textbox": {
+            "*": {
+                "border": [
+                    {
+                        "show": false
+                    }
+                ]
+            }
+        }
+    }
+}

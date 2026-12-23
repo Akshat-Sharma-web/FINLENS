@@ -1,0 +1,42 @@
+﻿concept_code,concept_name,description,statement_type,period_type,expected_unit
+revenue,Total Revenue,Total consolidated revenue from ordinary business activities,income_statement,duration,USD
+cost_of_revenue,Cost of Revenue,Total direct costs associated with reported revenue,income_statement,duration,USD
+gross_profit,Gross Profit,Revenue less compatible cost of revenue,income_statement,duration,USD
+operating_income,Operating Income,Reported operating profit or loss,income_statement,duration,USD
+net_income,Net Income,Net income or loss attributable to the parent entity,income_statement,duration,USD
+income_tax,Income Tax Expense,Reported income tax expense or benefit,income_statement,duration,USD
+interest_expense,Interest Expense,Gross interest expense on interest-bearing obligations,income_statement,duration,USD
+total_assets,Total Assets,Total consolidated assets,balance_sheet,instant,USD
+current_assets,Current Assets,Total assets classified as current,balance_sheet,instant,USD
+total_liabilities,Total Liabilities,Total consolidated liabilities excluding equity,balance_sheet,instant,USD
+current_liabilities,Current Liabilities,Total liabilities classified as current,balance_sheet,instant,USD
+stockholders_equity,Stockholders Equity,Equity attributable to the parent entity,balance_sheet,instant,USD
+cash_and_equivalents,Cash and Cash Equivalents,Cash and cash equivalents excluding separately reported restricted cash,balance_sheet,instant,USD
+short_term_investments,Short Term Investments,Current investments excluding cash equivalents,balance_sheet,instant,USD
+accounts_receivable,Accounts Receivable,Net current trade accounts receivable,balance_sheet,instant,USD
+inventory,Inventory,Total inventory net of applicable reserves,balance_sheet,instant,USD
+accounts_payable,Accounts Payable,Current trade accounts payable,balance_sheet,instant,USD
+short_term_debt,Short Term Debt,Total current interest-bearing debt including current maturities of long-term debt,balance_sheet,instant,USD
+long_term_debt,Long Term Debt,Noncurrent interest-bearing debt excluding current maturities,balance_sheet,instant,USD
+retained_earnings,Retained Earnings,Accumulated retained earnings or deficit,balance_sheet,instant,USD
+operating_cash_flow,Operating Cash Flow,Net cash provided by or used in operating activities,cash_flow,duration,USD
+investing_cash_flow,Investing Cash Flow,Net cash provided by or used in investing activities,cash_flow,duration,USD
+financing_cash_flow,Financing Cash Flow,Net cash provided by or used in financing activities,cash_flow,duration,USD
+capital_expenditure,Capital Expenditure,Cash payments to acquire property plant and equipment expressed as positive outflows,cash_flow,duration,USD
+depreciation_amortization,Depreciation and Amortization,Combined depreciation depletion and amortization expense,supplementary,duration,USD
+property_plant_equipment,Property Plant and Equipment,Net carrying amount of property plant and equipment,balance_sheet,instant,USD
+income_before_tax,Income Before Tax,Income or loss from continuing operations before income taxes,income_statement,duration,USD
+total_equity,Total Consolidated Equity,Total permanent equity including noncontrolling interests,balance_sheet,instant,USD
+temporary_equity,Temporary Equity,Equity classified outside permanent equity and liabilities,balance_sheet,instant,USD
+noncontrolling_interest,Noncontrolling Interest,Noncontrolling interests classified within permanent equity,balance_sheet,instant,USD
+consolidated_net_income,Consolidated Net Income,Consolidated net income including noncontrolling interests,income_statement,duration,USD
+noncurrent_liabilities,Noncurrent Liabilities,Total liabilities classified as noncurrent,balance_sheet,instant,USD
+cash_and_short_term_investments,Cash and Short Term Investments,Combined cash cash equivalents and short-term investments,balance_sheet,instant,USD
+short_term_borrowings,Short Term Borrowings,Debt originally issued with short-term maturities,balance_sheet,instant,USD
+current_long_term_debt,Current Long Term Debt,Current maturities of long-term debt excluding finance leases,balance_sheet,instant,USD
+total_long_term_debt,Total Long Term Debt,Long-term debt including current maturities and excluding finance leases,balance_sheet,instant,USD
+commercial_paper,Commercial Paper,Outstanding commercial paper carrying amount,balance_sheet,instant,USD
+current_debt_and_lease_obligations,Current Debt and Lease Obligations,Current maturities of long-term debt and lease obligations,balance_sheet,instant,USD
+current_finance_lease_liabilities,Current Finance Lease Liabilities,Finance lease liabilities classified as current,balance_sheet,instant,USD
+noncurrent_finance_lease_liabilities,Noncurrent Finance Lease Liabilities,Finance lease liabilities classified as noncurrent,balance_sheet,instant,USD
+interest_expense_debt,Interest Expense on Debt,Interest expense specifically attributable to borrowed funds,income_statement,duration,USD

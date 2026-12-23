@@ -1,0 +1,5 @@
+policy_code,description,automatic_selection,requires_scope_verification
+direct,Semantically compatible candidate subject to standard eligibility and reconciliation checks,true,false
+conditional,Requires explicit company and reporting period scope verification,false,true
+component,Supporting financial component not interchangeable with a complete financial balance,false,true
+excluded,Mapping prohibited for the intended standardized concept,false,false

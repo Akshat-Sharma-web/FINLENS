@@ -1,0 +1,49 @@
+concept_code,taxonomy,xbrl_tag,priority,sign_multiplier,mapping_notes
+revenue,us-gaap,Revenues,1,1,Consolidated revenue subject to scope verification
+revenue,us-gaap,RevenueFromContractWithCustomerExcludingAssessedTax,2,1,Use only when equivalent to total revenue
+revenue,us-gaap,SalesRevenueNet,3,1,Use only when representing total revenue
+cost_of_revenue,us-gaap,CostOfRevenue,1,1,Total reported cost of revenue
+cost_of_revenue,us-gaap,CostOfGoodsAndServicesSold,2,1,Verify equivalent consolidated cost scope
+gross_profit,us-gaap,GrossProfit,1,1,Directly reported gross profit
+operating_income,us-gaap,OperatingIncomeLoss,1,1,Preserve reported profit or loss
+net_income,us-gaap,NetIncomeLoss,1,1,Net income attributable to parent
+income_tax,us-gaap,IncomeTaxExpenseBenefit,1,1,Preserve expense or benefit sign
+interest_expense,us-gaap,InterestExpense,1,1,Verify gross interest expense scope
+total_assets,us-gaap,Assets,1,1,Total consolidated assets
+current_assets,us-gaap,AssetsCurrent,1,1,Total current assets
+total_liabilities,us-gaap,Liabilities,1,1,Total consolidated liabilities
+current_liabilities,us-gaap,LiabilitiesCurrent,1,1,Total current liabilities
+stockholders_equity,us-gaap,StockholdersEquity,1,1,Equity attributable to parent
+cash_and_equivalents,us-gaap,CashAndCashEquivalentsAtCarryingValue,1,1,Exclude separately reported restricted cash
+short_term_investments,us-gaap,ShortTermInvestments,1,1,Current investments excluding cash equivalents
+accounts_receivable,us-gaap,AccountsReceivableNetCurrent,1,1,Verify net current trade receivable scope
+inventory,us-gaap,InventoryNet,1,1,Total inventory net of reserves
+accounts_payable,us-gaap,AccountsPayableCurrent,1,1,Verify current trade payable scope
+short_term_debt,us-gaap,DebtCurrent,1,1,Verify complete current interest-bearing debt scope
+long_term_debt,us-gaap,LongTermDebtNoncurrent,1,1,Verify noncurrent debt and lease scope
+retained_earnings,us-gaap,RetainedEarningsAccumulatedDeficit,1,1,Preserve retained earnings or deficit
+operating_cash_flow,us-gaap,NetCashProvidedByUsedInOperatingActivities,1,1,Total operating cash flow
+investing_cash_flow,us-gaap,NetCashProvidedByUsedInInvestingActivities,1,1,Total investing cash flow
+financing_cash_flow,us-gaap,NetCashProvidedByUsedInFinancingActivities,1,1,Total financing cash flow
+capital_expenditure,us-gaap,PaymentsToAcquirePropertyPlantAndEquipment,1,1,Reported positive acquisition payments
+depreciation_amortization,us-gaap,DepreciationDepletionAndAmortization,1,1,Combined depreciation depletion and amortization
+property_plant_equipment,us-gaap,PropertyPlantAndEquipmentNet,1,1,Net property plant and equipment
+income_before_tax,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,1,1,Verify pretax continuing operations scope
+income_before_tax,us-gaap,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,2,1,Verify equity method and pretax scope
+total_equity,us-gaap,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,1,1,Total permanent consolidated equity
+temporary_equity,us-gaap,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests,1,1,Total separately classified temporary equity
+consolidated_net_income,us-gaap,ProfitLoss,1,1,Consolidated profit or loss including noncontrolling interests
+noncontrolling_interest,us-gaap,MinorityInterest,1,1,Equity attributable to noncontrolling interests excluding separately classified temporary equity
+noncurrent_liabilities,us-gaap,LiabilitiesNoncurrent,1,1,Total noncurrent liabilities
+cash_and_short_term_investments,us-gaap,CashCashEquivalentsAndShortTermInvestments,1,1,Combined cash equivalents and short-term investments
+short_term_borrowings,us-gaap,ShortTermBorrowings,1,1,Verify overlap with commercial paper
+current_long_term_debt,us-gaap,LongTermDebtCurrent,1,1,Current maturities excluding capital leases
+total_long_term_debt,us-gaap,LongTermDebt,1,1,Verify inclusion of current maturities
+commercial_paper,us-gaap,CommercialPaper,1,1,Do not add when already included in borrowings
+current_debt_and_lease_obligations,us-gaap,LongTermDebtAndCapitalLeaseObligationsCurrent,1,1,Combined current long-term debt and lease obligations
+current_finance_lease_liabilities,us-gaap,FinanceLeaseLiabilityCurrent,1,1,Discounted current finance lease liability
+current_finance_lease_liabilities,us-gaap,CapitalLeaseObligationsCurrent,2,1,Historical current capital lease liability
+noncurrent_finance_lease_liabilities,us-gaap,FinanceLeaseLiabilityNoncurrent,1,1,Discounted noncurrent finance lease liability
+noncurrent_finance_lease_liabilities,us-gaap,CapitalLeaseObligationsNoncurrent,2,1,Historical noncurrent capital lease liability
+interest_expense_debt,us-gaap,InterestExpenseDebt,1,1,Interest expense specifically attributable to debt
+short_term_investments,us-gaap,MarketableSecuritiesCurrent,2,1,Conditional use only when equivalent to total short-term investments
